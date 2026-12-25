@@ -92,47 +92,18 @@ I work across the whole product: data models, APIs, authentication, payments, th
 
 ## Tech Stack
 
-### AI
-
-* **Models and APIs:** Claude API, Claude Agent SDK, OpenAI API (GPT-4o vision, moderation, Assistants)
-* **Techniques:** RAG, hybrid search and reranking, tool calling, structured output, evaluation
-* **Tools:** pgvector, MCP, Python, FastAPI, Claude Code, Cursor
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,materialui,threejs,html,css" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Material UI, Three.js, HTML, CSS" />
-</p>
-
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,supabase,mongodb,redis,prisma,graphql,py,fastapi" alt="Node.js, NestJS, Express, PostgreSQL, Supabase, MongoDB, Redis, Prisma, GraphQL, Python, FastAPI" />
-</p>
-
-### Cloud & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,cloudflare,firebase,vercel,githubactions" alt="AWS, Docker, Cloudflare, Firebase, Vercel, GitHub Actions" />
-</p>
-
-### Testing & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=jest,vitest,git,github,figma,postman,vscode" alt="Jest, Vitest, Git, GitHub, Figma, Postman, VS Code" />
-</p>
-
-### Additional Technologies
-
-* Fastify, REST APIs, OpenAPI
-* Stripe, PayPal
-* Zustand, TanStack Query, Drizzle ORM
-* Playwright, React Testing Library, Cucumber
-* Resend, Twilio, Firebase Cloud Messaging
-* AWS S3, Lambda, MediaConvert
-* Google Maps Platform, Mapbox
-* Contentful, Payload CMS
-* Sentry, PostHog, Google Analytics 4, Google Tag Manager, Facebook Pixel
+| Area | Technologies |
+| :--- | :--- |
+| **AI Engineering** | Claude API, Claude Agent SDK, OpenAI API, MCP, RAG, tool calling, evaluation, pgvector |
+| **Languages** | TypeScript, JavaScript, Python, SQL |
+| **Frontend** | React, Next.js, Redux Toolkit, Zustand, TanStack Query, Tailwind CSS, MUI, Three.js |
+| **Backend** | Node.js, NestJS, Express, Fastify, FastAPI, REST, GraphQL, OpenAPI |
+| **Database** | PostgreSQL, Supabase, MongoDB, Redis, Prisma, Drizzle ORM |
+| **Cloud & DevOps** | AWS (S3, Lambda, MediaConvert), Docker, Cloudflare, Firebase, Vercel, GitHub Actions |
+| **Testing** | Playwright, Vitest, Jest, React Testing Library, Cucumber |
+| **Integrations** | Stripe, PayPal, Twilio, Resend, Google Maps, Mapbox, Contentful, Payload CMS |
+| **Monitoring & Analytics** | Sentry, PostHog, Google Analytics 4, Google Tag Manager, Facebook Pixel |
+| **Tools** | Claude Code, Cursor, Git, GitHub, Figma, Postman |
 
 ---
 
