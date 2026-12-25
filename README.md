@@ -2,7 +2,7 @@
 
 # Hi, I'm Tuan Tran 👋
 
-### Senior Full-Stack Engineer with a Strong Frontend Focus
+### Senior Full-Stack Engineer | AI Engineer
 
 Building scalable, high-performance, and <b>AI-powered</b> web applications for startups and international teams.
 
@@ -19,19 +19,24 @@ Building scalable, high-performance, and <b>AI-powered</b> web applications for 
 
 ## About Me
 
-I'm a **Senior Full-Stack Engineer with a strong frontend background**, specializing in **React, Next.js, TypeScript, and modern web application architecture**.
+I'm a **Senior Full-Stack Engineer and AI Engineer**. I build web products with **React, Next.js, TypeScript, Node.js, and PostgreSQL**, and the AI features inside them: **document search (RAG), agents with typed tools, and MCP servers**.
 
-Over **7 years**, I've built SaaS, marketplace, enterprise, and Web3 products for clients in **Australia, New Zealand, Europe, and the US**. Since 2025 I've owned products end to end, from the database and API to the interface, with **Node.js, Supabase, and PostgreSQL**.
+Over **7 years**, I've built SaaS, marketplace, enterprise, and Web3 products for clients in **Australia, New Zealand, Europe, and the US**. Since 2025 I've owned products end to end, from the database and API to the interface, including AI features on the **OpenAI API** that run in production.
 
-My strongest area is building complex frontend applications with clean architecture, reusable components, and excellent user experiences. I'm equally comfortable designing APIs, data models, authentication, payments, and third-party integrations.
+📂 **See my work:** the repositories pinned below have public code and live demos, and [my portfolio](https://portfolio-tuantran.vercel.app) shows more projects, including client work.
+
+I work across the whole product: data models, APIs, authentication, payments, third-party integrations, and interfaces that are fast and accessible.
 
 ### Highlights
 
+* 🤖 Shipped production AI features: GPT-4o document extraction and AI content moderation
+* 🔎 Built contract search, in a personal project, that finds 83% of the passages lawyers marked, against 59% for basic vector search ([how it was measured](https://github.com/tmtuanyd/clausebook#measured))
 * 🌍 Delivered products for clients in Australia, New Zealand, Europe, and the US
 * 🏗️ Designed a 230+ route API under one auth contract, shared by web and mobile apps
+* 📦 Ran the migration of 2,928 insurance policies and more than 230,000 files
+* 🔌 Brought about 20 outside services, such as Spotify, YouTube, and eBay, behind one Express and GraphQL API
 * ⚡ Cut ~1.4 MB of first-load JavaScript and enforce bundle budgets in CI
 * ♿ Brought core product flows to WCAG AA accessibility
-* 🤖 Shipped production AI features: GPT-4o document extraction and AI content moderation
 * 🔐 Built role-based access control and two-factor authentication across multi-portal SaaS
 * 💳 Integrated Stripe checkout, subscriptions, and webhooks
 * 🧪 Keep releases safe with unit, integration, and end-to-end tests
@@ -39,11 +44,12 @@ My strongest area is building complex frontend applications with clean architect
 
 ---
 
-## 🤖 AI in Production and in My Workflow
+## 🤖 AI Engineering
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI_API-GPT--4o-111317?style=for-the-badge" alt="OpenAI API, GPT-4o" />
   <img src="https://img.shields.io/badge/Claude_Code-AI--first_workflow-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Claude_API-Agents%2C_RAG_%26_MCP-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API: agents, RAG and MCP" />
   <img src="https://img.shields.io/badge/Cursor-Daily_driver-111317?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
 </p>
 
@@ -54,10 +60,18 @@ My strongest area is building complex frontend applications with clean architect
 * 🛍️ **AI shopping assistant (multi-brand e-commerce):** multi-chat assistant with message retry and reply feedback, plus search by image
 * 💬 **AI assistant chat (Web3 app):** OpenAI Assistants chat inside a Solana bridge app
 
+**AI systems I've built in the open (personal projects)**
+
+* 📑 **RAG with checked quotes ([Clausebook](https://github.com/tmtuanyd/clausebook)):** hybrid search with pgvector and reranking over contracts. The server compares every quote with the source PDF and withholds a statement without a real one. Python, FastAPI, Claude, MCP
+* 🧮 **Invoice review agent ([Tallyroom](https://github.com/tmtuanyd/tallyroom)):** typed tools read invoices and check them against orders and deliveries. Code decides the numbers, and only a person can approve
+* 💬 **Sales assistant ([Counterhand](https://github.com/tmtuanyd/counterhand)):** answers customers from the shop's catalogue, stops any reply with a price that no tool returned, and hands over to the team
+* 🎯 **Research agent ([Throughline](https://github.com/tmtuanyd/throughline)):** chooses its own steps from nine tools, and every claim must cite evidence the agent has read
+
 **How I build with AI**
 
 * ⚙️ **AI-first delivery with guardrails:** I work with Claude Code and Cursor every day, and I built hooks that block a commit or PR until a claim-by-claim review checklist is complete, plus a reviewer agent that checks changes without the author's context
 * 🛡️ **Fail-safe by design:** fallback modes and degraded-mode alerts, so an AI provider outage does not block the product
+* 📊 **Measured, not guessed:** evaluation sets that score search and answers, with the results and their limits published
 * 📐 **Structured output and prompt design:** prompts that return structured JSON the app can use directly
 
 ---
@@ -70,13 +84,19 @@ My strongest area is building complex frontend applications with clean architect
 
 * 🚀 MVPs and SaaS platforms built on Next.js, Supabase, and PostgreSQL
 * 🧩 Admin dashboards, multi-role portals, and internal tools
-* 🤖 AI features on the OpenAI API, built to keep working when the AI provider has an outage
+* 🤖 AI features on the OpenAI and Claude APIs: document extraction, search over your own documents, assistants, and agents
 * 💳 Payments, subscriptions, and billing with Stripe
 * ⚡ Performance, accessibility, and SEO audits and fixes for existing React and Next.js apps
 
 ---
 
 ## Tech Stack
+
+### AI
+
+* **Models and APIs:** Claude API, Claude Agent SDK, OpenAI API (GPT-4o vision, moderation, Assistants)
+* **Techniques:** RAG, hybrid search and reranking, tool calling, structured output, evaluation
+* **Tools:** pgvector, MCP, Python, FastAPI, Claude Code, Cursor
 
 ### Frontend
 
@@ -87,13 +107,13 @@ My strongest area is building complex frontend applications with clean architect
 ### Backend & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,graphql" alt="Node.js, Supabase, PostgreSQL, GraphQL" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,supabase,mongodb,redis,prisma,graphql,py,fastapi" alt="Node.js, NestJS, Express, PostgreSQL, Supabase, MongoDB, Redis, Prisma, GraphQL, Python, FastAPI" />
 </p>
 
 ### Cloud & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,cloudflare,firebase,vercel,githubactions" alt="AWS, Cloudflare, Firebase, Vercel, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,cloudflare,firebase,vercel,githubactions" alt="AWS, Docker, Cloudflare, Firebase, Vercel, GitHub Actions" />
 </p>
 
 ### Testing & Tools
@@ -106,8 +126,7 @@ My strongest area is building complex frontend applications with clean architect
 
 * Fastify, REST APIs, OpenAPI
 * Stripe, PayPal
-* OpenAI API (GPT-4o vision, moderation, Assistants)
-* Claude Code and Cursor
+* Zustand, TanStack Query, Drizzle ORM
 * Playwright, React Testing Library, Cucumber
 * Resend, Twilio, Firebase Cloud Messaging
 * AWS S3, Lambda, MediaConvert
@@ -191,7 +210,7 @@ I care about building software that is:
 
 ## Let's Connect
 
-I'm open to **senior full-stack and frontend roles** and to **freelance projects** with startups and product teams.
+I'm open to **senior full-stack, frontend, and AI engineering roles** and to **freelance projects** with startups and product teams.
 
 📧 **Email:** [tmtuanyd@gmail.com](mailto:tmtuanyd@gmail.com)
 
@@ -205,6 +224,6 @@ I'm open to **senior full-stack and frontend roles** and to **freelance projects
 
 ### Thanks for visiting! 👋
 
-*"Building scalable software with a strong focus on frontend quality, performance, and user experience."*
+*"Building reliable software, and AI that can show its proof."*
 
 </div>
